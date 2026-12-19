@@ -1,46 +1,38 @@
-Software Engineering Project - Trello Board
+Project Name: \[Your Project Name]
 
 
 
-Project Management Tool: Trello
+Course: Software Engineering
 
 
 
-Purpose:
+Project Management:
 
-Trello is used to organize project tasks, assign responsibilities,
-
-track progress, and manage the team's workflow.
+Trello
 
 
 
-The board contains:
+Version Control:
 
-\- Project tasks
-
-\- Task descriptions
-
-\- Assigned team members
-
-\- Task status
-
-\- Progress tracking
-
-\- Completed and pending activities
+Git and GitHub
 
 
 
-The Trello board is maintained separately from this GitHub repository.
+Team Collaboration:
+
+Team members work on separate branches and submit
+
+changes through Pull Requests.
 
 
 
-Trello Board URL:
+Main Branch:
 
-PASTE YOUR TRELLO BOARD URL HERE
+main
 
 
 
-This document connects the GitHub repository with the
+Project Tasks:
 
-project's task management board.
+Tasks and progress are maintained on the Trello board.
 
