@@ -82,3 +82,4 @@ The objective of these wireframes is to provide a clear, simple, and user-friend
 6. Conclusion
 
 These wireframes provide a visual reference for the proposed Hotel Management System and will support the future development of its user interfaces.
+Wireframe Design Contributor: marjia137
